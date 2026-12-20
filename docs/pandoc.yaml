@@ -1,0 +1,17 @@
+from: markdown
+to: latex
+pdf-engine: xelatex
+number-sections: true
+variables:
+  documentclass: article
+  fontsize: 11pt
+  fontfamily: lmodern
+  monofont: DejaVuSansMono
+  monofontoptions:
+    - Extension=.ttf
+    - BoldFont=*-Bold
+    - ItalicFont=*-Oblique
+    - BoldItalicFont=*-BoldOblique
+  geometry: margin=1in
+  linkcolor: MidnightBlue
+  urlcolor: MidnightBlue
